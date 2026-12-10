@@ -1,0 +1,32 @@
+{
+    "1": {
+        "name": "Sanjay",
+        "marks": 80.0,
+        "joining_date": "2026-12-04",
+        "leaving_date": null
+    },
+    "2": {
+        "name": "Shanthala",
+        "marks": 87.0,
+        "joining_date": "2026-12-04",
+        "leaving_date": "2026-12-04"
+    },
+    "3": {
+        "name": "Sumit",
+        "marks": 90.0,
+        "joining_date": "2026-12-04",
+        "leaving_date": null
+    },
+    "4": {
+        "name": "Navin",
+        "marks": 91.0,
+        "joining_date": "2026-12-05",
+        "leaving_date": null
+    },
+    "5": {
+        "name": "Kavin",
+        "marks": 92.0,
+        "joining_date": "2026-12-05",
+        "leaving_date": null
+    }
+}
