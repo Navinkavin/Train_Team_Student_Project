@@ -1,5 +1,5 @@
 
-name: Run Hello2 Python
+name: Run Hello3 Python
 
 on:
   push:
@@ -19,5 +19,5 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Run Hello2 Program
-        run: python hello2.py
+      - name: Run Hello3 Program
+        run: python hello3.py
