@@ -1,5 +1,5 @@
 
-name: Run Hello World Python
+name: Run Hello2 Python
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
       - main
 
 jobs:
-  hello:
+  hello1:
     runs-on: ubuntu-latest
 
     steps:
@@ -19,5 +19,5 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Run Python Program
-        run: python hello1.py
+      - name: Run Hello2 Program
+        run: python hello2.py
